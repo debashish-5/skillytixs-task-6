@@ -1,4 +1,4 @@
-# Skillytixs-task-6
+# DB Connection
 
 A practical implementation of a data pipeline, covering database creation, data manipulation, and visualization.
 
